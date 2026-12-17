@@ -1,0 +1,75 @@
+{
+  "name": "tool-plugin",
+  "owner": {
+    "name": "haziq1121"
+  },
+  "metadata": {
+    "description": "Koleksi plugin UI/UX dengan technical specification"
+  },
+  "plugins": [
+    {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "Developer handoff spec, design system audit, accessibility review, design critique and UX copy (Anthropic)",
+      "category": "design"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": "./plugins/ui-ux-pro-max",
+      "description": "Searchable UI/UX database and design system generator with token export (nextlevelbuilder)",
+      "category": "design"
+    },
+    {
+      "name": "design-systems",
+      "source": "./plugins/design-systems",
+      "description": "Component specs, design tokens, naming, theming and accessibility audits (MC Dean)",
+      "category": "design"
+    },
+    {
+      "name": "ui-design",
+      "source": "./plugins/ui-design",
+      "description": "Layout grids, colour systems, typography, spacing and responsive design (MC Dean)",
+      "category": "design"
+    },
+    {
+      "name": "interaction-design",
+      "source": "./plugins/interaction-design",
+      "description": "State machines, micro-interaction specs, forms, loading and error states (MC Dean)",
+      "category": "design"
+    },
+    {
+      "name": "design-ops",
+      "source": "./plugins/design-ops",
+      "description": "Handoff specs, design QA checklists and design reviews (MC Dean)",
+      "category": "design"
+    },
+    {
+      "name": "prototyping-testing",
+      "source": "./plugins/prototyping-testing",
+      "description": "Wireframe specs, user flows, heuristic evaluation and test plans (MC Dean)",
+      "category": "design"
+    },
+    {
+      "name": "frontend-design",
+      "source": "./plugins/frontend-design",
+      "description": "Distinctive frontend visual design guidance (Anthropic)",
+      "category": "design"
+    },
+    {
+      "name": "web-design-guidelines",
+      "source": "./plugins/web-design-guidelines",
+      "description": "Review UI code against Web Interface Guidelines (Vercel)",
+      "category": "design"
+    },
+    {
+      "name": "figma",
+      "source": {
+        "source": "github",
+        "repo": "figma/mcp-server-guide",
+        "sha": "e148867014aba9505c83f8f44c6567a729f77ef6"
+      },
+      "description": "Official Figma MCP server and skills, installed directly from Figma's own repo",
+      "category": "design"
+    }
+  ]
+}
