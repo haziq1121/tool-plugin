@@ -62,6 +62,42 @@
       "category": "design"
     },
     {
+      "name": "ui-design-hobson",
+      "source": "./plugins/ui-design-hobson",
+      "description": "UI/UX for web and mobile (iOS, Android, React Native): design systems, responsive layout, accessibility, components (Seth Hobson)",
+      "category": "design"
+    },
+    {
+      "name": "accessibility-compliance",
+      "source": "./plugins/accessibility-compliance",
+      "description": "WCAG 2.2 audits, screen reader testing and keyboard navigation checks (Seth Hobson)",
+      "category": "design"
+    },
+    {
+      "name": "design-research",
+      "source": "./plugins/design-research",
+      "description": "Personas, journey maps, interview scripts, surveys and usability test plans (MC Dean)",
+      "category": "design"
+    },
+    {
+      "name": "ux-strategy",
+      "source": "./plugins/ux-strategy",
+      "description": "Problem framing, competitive analysis, information architecture, UX metrics and service blueprints (MC Dean)",
+      "category": "design"
+    },
+    {
+      "name": "designer-toolkit",
+      "source": "./plugins/designer-toolkit",
+      "description": "Design rationale, presentations, case studies, UX writing and token audits (MC Dean)",
+      "category": "design"
+    },
+    {
+      "name": "visual-critique",
+      "source": "./plugins/visual-critique",
+      "description": "Critique of hierarchy, colour, typography, composition and affordance on a rendered screen (MC Dean)",
+      "category": "design"
+    },
+    {
       "name": "figma",
       "source": {
         "source": "github",
