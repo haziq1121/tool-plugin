@@ -1,42 +1,42 @@
 # tool-plugin
 
-Koleksi plugin UI/UX dengan fail sebenar dan dokumentasi teknikal.
+A collection of UI/UX plugins with their actual files and technical documentation.
 
-**[Buka katalog penuh](KATALOG.md)** untuk perbandingan, kegunaan dan technical specification setiap plugin.
+**[Open the full catalog](KATALOG.md)** for comparisons, use cases and the technical specification of each plugin.
 
-## Plugin tersedia
+## Available plugins
 
-| Plugin | Guna dalam | Bahagian teknikal / specification | Fail | Lesen |
+| Plugin | Used in | Technical / specification coverage | Files | License |
 | --- | --- | --- | --- | --- |
-| Design (Anthropic) | Claude Code | Handoff spec, audit design system, semakan accessibility | [plugins/design](plugins/design/) | [Apache 2.0](plugins/design/LICENSE) |
-| UI/UX Pro Max | Claude Code | Design system, token JSON/CSS, checklist UX, panduan ikut framework | [plugins/ui-ux-pro-max](plugins/ui-ux-pro-max/) | [MIT](plugins/ui-ux-pro-max/LICENSE) |
-| Design Systems | Claude Code | Component spec, design token, penamaan, tema | [plugins/design-systems](plugins/design-systems/) | [MIT](plugins/design-systems/LICENSE) |
-| UI Design | Claude Code | Grid, spacing, typography, warna, responsive | [plugins/ui-design](plugins/ui-design/) | [MIT](plugins/ui-design/LICENSE) |
-| Interaction Design | Claude Code | State, micro-interaction, borang, loading, error | [plugins/interaction-design](plugins/interaction-design/) | [MIT](plugins/interaction-design/LICENSE) |
-| Design Ops | Claude Code | Handoff spec, QA checklist, design review | [plugins/design-ops](plugins/design-ops/) | [MIT](plugins/design-ops/LICENSE) |
-| Prototyping & Testing | Claude Code | Wireframe spec, user flow, pelan ujian | [plugins/prototyping-testing](plugins/prototyping-testing/) | [MIT](plugins/prototyping-testing/LICENSE) |
-| Frontend Design (Anthropic) | Claude Code | Arah visual untuk UI web | [plugins/frontend-design](plugins/frontend-design/) | [Apache 2.0](plugins/frontend-design/LICENSE) |
-| Web Design Guidelines (Vercel) | Claude Code | Semakan kod UI ikut fail dan baris | [plugins/web-design-guidelines](plugins/web-design-guidelines/) | [MIT](plugins/web-design-guidelines/UPSTREAM.md) |
-| UI Design (Hobson) | Claude Code | UI web dan mobile, design system, responsive, accessibility | [plugins/ui-design-hobson](plugins/ui-design-hobson/) | [MIT](plugins/ui-design-hobson/LICENSE) |
-| Accessibility Compliance | Claude Code | Audit WCAG 2.2, ujian screen reader dan keyboard | [plugins/accessibility-compliance](plugins/accessibility-compliance/) | [MIT](plugins/accessibility-compliance/LICENSE) |
-| Design Research | Claude Code | Persona, journey map, skrip temu bual, pelan ujian usability | [plugins/design-research](plugins/design-research/) | [MIT](plugins/design-research/LICENSE) |
-| UX Strategy | Claude Code | Information architecture, metrik UX, service blueprint | [plugins/ux-strategy](plugins/ux-strategy/) | [MIT](plugins/ux-strategy/LICENSE) |
-| Designer Toolkit | Claude Code | Rasional design, presentation, UX writing, audit token | [plugins/designer-toolkit](plugins/designer-toolkit/) | [MIT](plugins/designer-toolkit/LICENSE) |
-| Visual Critique | Claude Code | Kritik hierarki, warna, typography dan komposisi | [plugins/visual-critique](plugins/visual-critique/) | [MIT](plugins/visual-critique/LICENSE) |
-| Figma (rasmi) | Claude Code | Baca design context, variables dan komponen dari Figma | Dipasang terus dari [repo Figma](https://github.com/figma/mcp-server-guide) | [Figma Developer Terms](https://www.figma.com/legal/developer-terms/) |
-| Figma Superpowers (prototype) | Figma desktop | Export data design ke SQLite untuk analisis spec | [plugins/figma-superpowers](plugins/figma-superpowers/) | [MIT](plugins/figma-superpowers/LICENSE) |
+| Design (Anthropic) | Claude Code | Handoff specs, design system audits, accessibility reviews | [plugins/design](plugins/design/) | [Apache 2.0](plugins/design/LICENSE) |
+| UI/UX Pro Max | Claude Code | Design systems, JSON/CSS tokens, UX checklists, framework-specific guidance | [plugins/ui-ux-pro-max](plugins/ui-ux-pro-max/) | [MIT](plugins/ui-ux-pro-max/LICENSE) |
+| Design Systems | Claude Code | Component specs, design tokens, naming, theming | [plugins/design-systems](plugins/design-systems/) | [MIT](plugins/design-systems/LICENSE) |
+| UI Design | Claude Code | Grid, spacing, typography, color, responsive layout | [plugins/ui-design](plugins/ui-design/) | [MIT](plugins/ui-design/LICENSE) |
+| Interaction Design | Claude Code | States, micro-interactions, forms, loading, errors | [plugins/interaction-design](plugins/interaction-design/) | [MIT](plugins/interaction-design/LICENSE) |
+| Design Ops | Claude Code | Handoff specs, QA checklists, design reviews | [plugins/design-ops](plugins/design-ops/) | [MIT](plugins/design-ops/LICENSE) |
+| Prototyping & Testing | Claude Code | Wireframe specs, user flows, test plans | [plugins/prototyping-testing](plugins/prototyping-testing/) | [MIT](plugins/prototyping-testing/LICENSE) |
+| Frontend Design (Anthropic) | Claude Code | Visual direction for web UI | [plugins/frontend-design](plugins/frontend-design/) | [Apache 2.0](plugins/frontend-design/LICENSE) |
+| Web Design Guidelines (Vercel) | Claude Code | UI code review by file and line | [plugins/web-design-guidelines](plugins/web-design-guidelines/) | [MIT](plugins/web-design-guidelines/UPSTREAM.md) |
+| UI Design (Hobson) | Claude Code | Web and mobile UI, design systems, responsive layout, accessibility | [plugins/ui-design-hobson](plugins/ui-design-hobson/) | [MIT](plugins/ui-design-hobson/LICENSE) |
+| Accessibility Compliance | Claude Code | WCAG 2.2 audits, screen reader and keyboard testing | [plugins/accessibility-compliance](plugins/accessibility-compliance/) | [MIT](plugins/accessibility-compliance/LICENSE) |
+| Design Research | Claude Code | Personas, journey maps, interview scripts, usability test plans | [plugins/design-research](plugins/design-research/) | [MIT](plugins/design-research/LICENSE) |
+| UX Strategy | Claude Code | Information architecture, UX metrics, service blueprints | [plugins/ux-strategy](plugins/ux-strategy/) | [MIT](plugins/ux-strategy/LICENSE) |
+| Designer Toolkit | Claude Code | Design rationale, presentations, UX writing, token audits | [plugins/designer-toolkit](plugins/designer-toolkit/) | [MIT](plugins/designer-toolkit/LICENSE) |
+| Visual Critique | Claude Code | Critique of hierarchy, color, typography and composition | [plugins/visual-critique](plugins/visual-critique/) | [MIT](plugins/visual-critique/LICENSE) |
+| Figma (official) | Claude Code | Reads design context, variables and components from Figma | Installed directly from the [Figma repo](https://github.com/figma/mcp-server-guide) | [Figma Developer Terms](https://www.figma.com/legal/developer-terms/) |
+| Figma Superpowers (prototype) | Figma desktop | Exports design data to SQLite for spec analysis | [plugins/figma-superpowers](plugins/figma-superpowers/) | [MIT](plugins/figma-superpowers/LICENSE) |
 
-Fail plugin rasmi Figma tidak disalin ke sini kerana repo asalnya tiada fail lesen.
+The official Figma plugin files are not copied here because the original repo has no license file.
 
-## Install dalam Claude Code
+## Install in Claude Code
 
-Daftarkan repo ini sekali sahaja:
+Register this repo once:
 
 ```
 /plugin marketplace add haziq1121/tool-plugin
 ```
 
-Kemudian pasang plugin yang diperlukan:
+Then install the plugins you need:
 
 ```
 /plugin install design@tool-plugin
@@ -57,65 +57,65 @@ Kemudian pasang plugin yang diperlukan:
 /plugin install figma@tool-plugin
 ```
 
-- **Design** turut menyenaraikan sambungan ke Slack, Figma, Linear, Asana, Atlassian, Notion dan Intercom. Semuanya pilihan dan perlukan log masuk sendiri. Sambungan Gmail dan Google Calendar tiada alamat dalam fail upstream, jadi ia tidak berfungsi.
-- **UI/UX Pro Max** perlukan Python 3.
-- **Figma** perlukan akaun Figma.
-- **UI Design (Hobson)** dinamakan begitu kerana repo ini sudah ada plugin **UI Design** daripada MC Dean.
+- **Design** also lists connectors for Slack, Figma, Linear, Asana, Atlassian, Notion and Intercom. All are optional and need their own sign-in. The Gmail and Google Calendar connectors have no address in the upstream files, so they do not work.
+- **UI/UX Pro Max** requires Python 3.
+- **Figma** requires a Figma account.
+- **UI Design (Hobson)** is named this way because this repo already has a **UI Design** plugin from MC Dean.
 
-## Technical specification setiap plugin
+## Technical specification of each plugin
 
 ### Design
 
-| Skill | Hasil |
+| Skill | Output |
 | --- | --- |
-| [design-handoff](plugins/design/skills/design-handoff/SKILL.md) | Layout, breakpoint, design token, props dan state komponen, animasi, edge case, accessibility |
-| [design-system](plugins/design/skills/design-system/SKILL.md) | Audit penamaan, token dan kelengkapan komponen; dokumentasi komponen |
-| [accessibility-review](plugins/design/skills/accessibility-review/SKILL.md) | Laporan semakan WCAG 2.1 AA |
+| [design-handoff](plugins/design/skills/design-handoff/SKILL.md) | Layout, breakpoints, design tokens, component props and states, animation, edge cases, accessibility |
+| [design-system](plugins/design/skills/design-system/SKILL.md) | Audit of naming, tokens and component completeness; component documentation |
+| [accessibility-review](plugins/design/skills/accessibility-review/SKILL.md) | WCAG 2.1 AA review report |
 
-Contoh: “Sediakan handoff spec untuk halaman ini, termasuk token, state dan breakpoint.”
+Example: "Prepare a handoff spec for this page, including tokens, states and breakpoints."
 
 ### UI/UX Pro Max
 
-| Skill | Hasil |
+| Skill | Output |
 | --- | --- |
-| [ui-ux-pro-max](plugins/ui-ux-pro-max/.claude/skills/ui-ux-pro-max/SKILL.md) | Cadangan gaya, warna, font, carta dan panduan UX |
-| [design-system](plugins/ui-ux-pro-max/.claude/skills/design-system/SKILL.md) | Struktur token tiga lapisan dan spesifikasi komponen |
-| [ui-styling](plugins/ui-ux-pro-max/.claude/skills/ui-styling/SKILL.md) | Panduan shadcn/ui dan Tailwind CSS |
+| [ui-ux-pro-max](plugins/ui-ux-pro-max/.claude/skills/ui-ux-pro-max/SKILL.md) | Recommended styles, colors, fonts, charts and UX guidance |
+| [design-system](plugins/ui-ux-pro-max/.claude/skills/design-system/SKILL.md) | Three-layer token structure and component specifications |
+| [ui-styling](plugins/ui-ux-pro-max/.claude/skills/ui-styling/SKILL.md) | shadcn/ui and Tailwind CSS guidance |
 
-Contoh: “Jana design system untuk website korporat data center dan export token CSS.”
+Example: "Generate a design system for a corporate data center website and export CSS tokens."
 
-### Plugin lain
+### Other plugins
 
-Spesifikasi dan contoh penggunaan untuk semua plugin lain ada dalam [katalog](KATALOG.md).
+Specifications and usage examples for all other plugins are in the [catalog](KATALOG.md).
 
 ### Figma Superpowers
 
-Rujuk [design dan behaviour specs](plugins/figma-superpowers/docs/superpowers/specs/) dan [README asal](plugins/figma-superpowers/README.md).
+See the [design and behaviour specs](plugins/figma-superpowers/docs/superpowers/specs/) and the [original README](plugins/figma-superpowers/README.md).
 
-## Install Figma Superpowers dalam Figma
+## Install Figma Superpowers in Figma
 
-1. Download repo ini: **Code → Download ZIP**, kemudian extract.
-2. Buka Figma desktop dan buka satu design file.
-3. Pilih **Plugins → Development → Import plugin from manifest**.
-4. Pilih `plugins/figma-superpowers/manifest.json`.
-5. Jalankan **Figma Superpowers** melalui menu Development.
+1. Download this repo: **Code → Download ZIP**, then extract it.
+2. Open Figma desktop and open a design file.
+3. Choose **Plugins → Development → Import plugin from manifest**.
+4. Select `plugins/figma-superpowers/manifest.json`.
+5. Run **Figma Superpowers** from the Development menu.
 
-Cara guna:
+How to use it:
 
-- **Copy Selection Context:** dapatkan konteks elemen terpilih.
-- **Export Complete File to SQLite:** export pages, layers, geometry, component links, variables dan styles. Berikan ZIP yang terhasil kepada AI dan minta specification berdasarkan data itu.
+- **Copy Selection Context:** gets the context of the selected element.
+- **Export Complete File to SQLite:** exports pages, layers, geometry, component links, variables and styles. Give the resulting ZIP to an AI and ask for a specification based on that data.
 
-Plugin ini mengekstrak data design; ia tidak menjamin dokumen spec lengkap secara automatik. Tooling Clipboard Bridge boleh menjalankan JavaScript yang ditampal dengan akses Figma, jadi semak kod sebelum menjalankannya.
+This plugin extracts design data; it does not automatically guarantee a complete spec document. The Clipboard Bridge tooling can run pasted JavaScript with Figma access, so review the code before running it.
 
-## Status semakan (18 Disember 2026)
+## Review status (18 December 2026)
 
-- Enam plugin tambahan (18 Disember 2026) dipilih kerana repo asalnya popular (wshobson/agents kira-kira 43.9K bintang, Owl-Listener/designer-skills kira-kira 3.7K), berlesen MIT, dan hanya mengandungi arahan teks tanpa hook, skrip atau MCP server.
-- Fail plugin yang disalin sepadan dengan commit upstream (blob SHA disahkan).
-- Marketplace dan semua manifest plugin Claude Code dalam repo ini lulus `claude plugin validate`.
-- Skrip design system UI/UX Pro Max berjaya dijalankan dengan Python 3.14.
-- Belum diuji: pemasangan melalui `/plugin install`, sambungan Figma, dan Figma Superpowers dalam Figma.
+- The six additional plugins (18 December 2026) were chosen because their original repos are popular (wshobson/agents about 43.9K stars, Owl-Listener/designer-skills about 3.7K), MIT-licensed, and contain only text instructions with no hooks, scripts or MCP servers.
+- The copied plugin files match the upstream commits (blob SHAs verified).
+- The marketplace and all Claude Code plugin manifests in this repo pass `claude plugin validate`.
+- The UI/UX Pro Max design system script runs successfully with Python 3.14.
+- Not yet tested: installation through `/plugin install`, the Figma connection, and Figma Superpowers inside Figma.
 
-## Sumber
+## Sources
 
 | Plugin | Upstream | Commit |
 | --- | --- | --- |
@@ -125,7 +125,7 @@ Plugin ini mengekstrak data design; ia tidak menjamin dokumen spec lengkap secar
 | UI Design (Hobson), Accessibility Compliance | [wshobson/agents](https://github.com/wshobson/agents) | `ec7a90c` |
 | Frontend Design | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design) | `03ee161` |
 | Web Design Guidelines | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines) | `18e8440` |
-| Figma (rasmi) | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | `e148867` |
+| Figma (official) | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | `e148867` |
 | Figma Superpowers | [hmSchuller/figma-superpowers](https://github.com/hmSchuller/figma-superpowers) | `26a295b` |
 
-Lesen dan attribution asal dikekalkan. Butiran ada dalam `UPSTREAM.md` setiap folder.
+Original licenses and attribution are preserved. Details are in each folder's `UPSTREAM.md`.
